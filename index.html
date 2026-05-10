@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Informations invisibles pour le navigateur -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lotus — Our Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- RESTAURANT HEADER -->
+    <header>
+        <h1>🏝️Lotus</h1>
+        <p class="slogan">Home cooking, local flavors</p>
+    </header>
+
+  <!-- NAVIGATION BETWEEN CATEGORIES -->
+    <nav>
+        <button onclick="filterMenu('all')">All</button>
+        <button onclick="filterMenu('drinks')">Drinks</button>
+        <button onclick="filterMenu('brunch')">Brunch Menu</button>
+        <button onclick="filterMenu('appetizer')">Appetizer</button>
+        <button onclick="filterMenu('one-dish')">One-Dish Meal</button>
+        <button onclick="filterMenu('thai-salad')">Thai Salad</button>
+        <button onclick="filterMenu('desserts')">Desserts</button>
+    </nav>
+
+    <!-- MAIN CONTENT : THE MENU -->
+    <main>
+
+        <!-- DRINKS SECTION -->
+        <section id="drinks">
+            <h2>Drinks</h2>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>Water</h3>
+                    <p></p>
+                </div>
+                <span class="price">฿20</span>
+            </div>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>Coke</h3>
+                    <p>Can / Zero / Light</p>
+                </div>
+                <span class="price">฿40</span>
+            </div>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>Lipton</h3>
+                    <p>Lemon / Peach</p>
+                </div>
+                <span class="price">฿40</span>
+            </div>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>Juice</h3>
+                    <p>Mango / Strawberry / Pineapple / Lemon / Banana / Orange / Watermelon / Apple / Passion Fruit / Mixed fruit / Fresh coconut</p>
+                </div>
+                <span class="price">฿100</span>
+            </div>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>Beer</h3>
+                    <p>Chang / Leo / Singha</p>
+                </div>
+                <span class="price">฿120</span>
+            </div>
+
+        </section>
+
+        <!-- BRUNCH SECTION -->
+        <section id="brunch">
+            <h2>Brunch Menu</h2>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>Classic Pancake</h3>
+                    <p>Soft pancakes made from wheat flour, eggs, milk, sugar, and baking powder. They are served hot with butter and a mapple syrup.</p>
+                </div>
+                <span class="price">฿98</span>
+            </div>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>French Toast with banana</h3>
+                    <p>French toast toasted to a golden crisp, served with caramelized bananas coated in sugar and torched until golden, drizzled with maple syrup for added sweetness, and optionally topped with ice cream for a refreshing touch.</p>
+                </div>
+                <span class="price">฿148</span>
+            </div>
+
+        </section>
+
+        <!-- Appetizer SECTION -->
+        <section id="appetizer">
+            <h2>Appetizer</h2>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>Thung Tong</h3>
+                    <p>One o the traditional Thai dessert that has evolved over time, with various forms introduced to suit the preference to each era. Generally, Thung Thong originated from the use of fried dough as the main ingredient, with a variety of fillings such as mung bean paste or sweet pork, depending on the local tastes or individual preferences.</p>
+                </div>
+                <span class="price">฿148</span>
+            </div>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>Spring Rolls</h3>
+                    <p>Popular dish in Thailand and many countries in Asia, originating from China. Fried spring rolls are associated with the Chinese New Year festival, where they are often used in celebrations or given as a gifts during the holiday season.</p>
+                </div>
+                <span class="price">฿148</span>
+            </div>
+
+        </section>
+
+        <!-- One-dish meal -->
+        <section id="one-dish">
+            <h2>One-Dish Meal</h2>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>Pad Thai</h3>
+                    <p>One of the most famous dishes in Thailand and known worldwide. Using ingredients such as rice noodles, eggs, tofu, peanuts, shrimp, and various seasonings, wich give Pad Thai a well-balanced and delicious flavor.</p>
+                </div>
+                <span class="price">฿178</span>
+            </div>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>Tom Kha Gai</h3>
+                    <p>"Tom Kha Gai" or "Thai Chicken Coconut Soup" is a traditional Thai soup with a unique flavor from galangal, kaffir lime leaves, lemongrass, and coriander. It is influenced by Laos, where herbs are used to help nourish the the body. Tom Kha Gai is a famous Thai dishes, with a banlanced taste of spicy, sour, sweet, and creamy coconut milk, make it popular dish both in Thailand and internationally.</p>
+                </div>
+                <span class="price">฿198</span>
+            </div>
+
+        </section>
+
+        <!-- Thai salad -->
+        <section id="thai-salad">
+            <h2>Thai salad</h2>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>Som Tam</h3>
+                    <p>"Som Tam" or "Thai papaya Salad" is a spicy and delicious dish from the northestern region of Thailand. It is made with fresh herbs and a variety of ingredients such as chili, lime, palm sugar, ans roasted peanuts, which are perfectly combined to create a balanced flavour of sour, sweet ,and salty. The taste ca be ajusted to suit personal preferences. It can be enjoyed as a main dish or paired with other dishes.</p>
+                </div>
+                <span class="price">฿148</span>
+            </div>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>Larp</h3>
+                    <p>Famous dish from the Isan region of Thailand. It is made with minced meat, such as pork or chicken, mixed with ground toased rice, shallots, spring onions, mint leaves, and season with chili, lime juice, and fish sauce. This creates a balances flavor profile of spiciness, sourness, and saltiness.</p>
+                </div>
+                <span class="price">฿158</span>
+            </div>
+
+        </section>
+
+        <!-- Dessert -->
+        <section id="desserts">
+            <h2>Desserts</h2>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>Roti Ice Cream</h3>
+                    <p>Popular dessert in Thailand, wich consist of a crispy, golden-brown roti (a type of flatbread) served with a scoop of ice cream, often topped with various toppings such as chocolate syrup, condensed milk, or fruit. It's a delicious combination of warm and crispy roti with cold, creamy ice cream.</p>
+                </div>
+                <span class="price">฿198</span>
+            </div>
+
+            <div class="dish">
+                <div class="dish-info">
+                    <h3>Mango Sticky Rice</h3>
+                    <p>The most famous and popular dessert in Thailand, especially during the mango season when th e mangoes are fully ripe.It is a dessert with a sweet and creamy flavor from the sticky rice and coconut milk, complemented by the frlagrant and rich taste of fresh mangoes. Loved by both tourists seeking an authentic taste of Thailand.</p>
+                </div>
+                <span class="price">฿228</span>
+            </div>
+
+        </section>
+    
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p><a href="https://maps.app.goo.gl/b2aKEDb3rc5tAjJy9" target="_blank" rel="noopener noreferrer"> 9/8 village No. 1, Koh Tao Subdistrict, Koh Phangan District, Koh Tao, Koh phangan, Surat Thani 84360, Thailand</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

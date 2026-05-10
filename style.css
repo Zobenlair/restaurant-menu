@@ -1,0 +1,179 @@
+/* ===== RÈGLES GÉNÉRALES ===== */
+
+/* On remet à zéro les marges par défaut du navigateur */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Police et couleur de fond de toute la page */
+body {
+  font-family: Georgia, serif;
+  background-color: #f9f5f0;
+  color: #2c2c2c;
+}
+
+
+/* ===== EN-TÊTE ===== */
+
+header {
+  background-color: #1a1a2e;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+
+.slogan {
+  margin-top: 8px;
+  font-style: italic;
+  color: #c9a96e;
+}
+
+
+/* ===== NAVIGATION ===== */
+
+nav {
+  background-color: #c9a96e;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 14px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Effet au survol d'un lien */
+nav a:hover {
+  color: #1a1a2e;
+}
+
+nav button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+nav button:hover {
+  color: #1a1a2e;
+}
+
+/* ===== CONTENU PRINCIPAL ===== */
+
+main {
+  max-width: 800px;      /* La page ne s'élargit pas trop sur grand écran */
+  margin: 40px auto;     /* Centré horizontalement */
+  padding: 0 20px;
+}
+
+
+/* ===== SECTIONS (Starters, Mains, Desserts) ===== */
+
+section {
+  margin-bottom: 50px;
+}
+
+section h2 {
+  font-size: 1.6rem;
+  color: #1a1a2e;
+  border-bottom: 2px solid #c9a96e;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+
+/* ===== CHAQUE PLAT ===== */
+
+.dish {
+  display: flex;
+  justify-content: space-between;  /* Nom à gauche, prix à droite */
+  align-items: flex-start;
+  padding: 16px 0;
+  border-bottom: 1px solid #e0d6c8;
+}
+
+.dish-info h3 {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.dish-info p {
+  color: #777;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.price {
+  font-weight: bold;
+  color: #c9a96e;
+  font-size: 1.1rem;
+  white-space: nowrap;  /* Le prix ne se coupe jamais en deux lignes */
+  margin-left: 20px;
+}
+
+
+/* ===== PIED DE PAGE ===== */
+
+footer {
+  background-color: #1a1a2e;
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.85rem;
+}
+
+footer a {
+  color: #c9a96e;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ===== RESPONSIVE — écrans inférieurs à 600px (mobile) ===== */
+@media (max-width: 600px) {
+
+  /* Le titre du restaurant devient plus petit */
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  /* Les liens de navigation se mettent en colonne */
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  /* Le nom du plat et le prix se mettent en colonne */
+  .dish {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  /* Le prix n'a plus besoin de marge à gauche */
+  .price {
+    margin-left: 0;
+  }
+
+}
